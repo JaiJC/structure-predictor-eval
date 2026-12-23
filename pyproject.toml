@@ -1,0 +1,11 @@
+[project]
+name = "structure-predictor-eval"
+version = "0.1.0"
+description = "Model-agnostic, reproducible evaluation harness for biomolecular structure predictors (Chai-1 adapter included)."
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "gemmi", "matplotlib", "requests", "snakemake"]
+[project.optional-dependencies]
+predict = ["chai_lab"]
+test = ["pytest"]
+[tool.setuptools]
+packages = ["structpred_eval"]

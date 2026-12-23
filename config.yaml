@@ -1,0 +1,9 @@
+# Release-date cutoff: pick a date AFTER your model's training cutoff (verify against the model's tech report).
+release_after: "2022-01-01"
+max_resolution: 2.5
+max_polymer_chains: 3
+max_total_residues: 800
+n_targets: 50
+seed: 0
+use_msa_server: true     # chai-lab: free ColabFold MSA server. Set false + supply MSAs for fully offline runs.
+num_samples: 5
